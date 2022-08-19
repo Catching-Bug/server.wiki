@@ -1,7 +1,6 @@
 # Catch Bug Application Server
 
-# 맞닿은 문제와 고찰
-
+# 이슈
 
 # ERD
 
