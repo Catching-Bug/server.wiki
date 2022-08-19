@@ -1,5 +1,8 @@
 # Catch Bug Application Server
 
+# 맞닿은 문제와 고찰
+
+
 # ERD
 
 # Server Architecture
