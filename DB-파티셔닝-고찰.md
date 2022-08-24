@@ -132,6 +132,11 @@ JPA의 auto ddl을 살펴보았습니다.
 
 engine을 "InnoDB"로 설정해준다는 것을 파악했고, 직접 "MYISAM" 엔진으로 설정해주어야겠다는 생각으로 DDL을 직접 작성했습니다.
 
+> InnoDB와 MYISAM 엔진의 차이는 세컨더리 인덱스(pk외에 다른 컬럼이 인덱스로 저장되어 있는 인덱스)에 어떠한 값이 저장되어 있냐의 차이라고 합니다. MYISAM 엔진은 실제 데이터의 물리적인 주소가 저장되어 있고, InnoDB는 대상 데이터의 pk인 논리적인 주소가 저장되어 있다고 합니다.
+
+위에 대한 제 생각으로는 파티셔닝은 실제 물리 테이블을 나누는 작업이기 때문에 InnoDB 엔진으로 수행하게 되면 
+실제 데이터는 논리 주소로 저장되어 있기 때문에 지원안해준다고 생각이 듭니다!
+
 ### ERROR 1503
 해당 에러 메세지는 다음과 같습니다.
 > A PRIMARY KEY must include all columns in the table's partitioning function
