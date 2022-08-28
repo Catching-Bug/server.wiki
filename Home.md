@@ -4,7 +4,7 @@
 프로젝트를 진행하면서 생긴 이슈와 고찰에 관한 내용입니다.
 
 |내용|
-|:-----:|
+|:-----|
 |[✅ DB 파티셔닝 고찰](https://github.com/Catching-Bug/server/wiki/DB-%ED%8C%8C%ED%8B%B0%EC%85%94%EB%8B%9D-%EA%B3%A0%EC%B0%B0)|
 |[✅ 더미데이터 준비](https://github.com/Catching-Bug/server/wiki/%EB%8D%94%EB%AF%B8%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0)|
 |[✅ 동시성 이슈](https://github.com/Catching-Bug/server/wiki/%EB%8D%94%EB%AF%B8%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A4%80%EB%B9%84%ED%95%98%EA%B8%B0)|
