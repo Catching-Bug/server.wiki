@@ -11,6 +11,7 @@
 |[✅ 이벤트 적용 고찰](https://github.com/Catching-Bug/server/wiki/%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EC%A0%81%EC%9A%A9-%EA%B3%A0%EC%B0%B0)|
 |[✅ Entity 도메인 적용 고찰](https://github.com/Catching-Bug/server/wiki/Employ-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%A0%81%EC%9A%A9-%EA%B3%A0%EC%B0%B0)|
 |[✅ 위치 조회 API 대용량 처리 방안](https://github.com/Catching-Bug/server/wiki/Employ-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%A0%81%EC%9A%A9-%EA%B3%A0%EC%B0%B0)|
+|[✅ Entity Delete가 되지않은 문제](https://github.com/Catching-Bug/server/wiki/Entity-Delete%EA%B0%80-%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EB%AC%B8%EC%A0%9C)|
 
 # ERD
 
