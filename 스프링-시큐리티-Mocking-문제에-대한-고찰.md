@@ -11,5 +11,5 @@ Controller를 테스트하면서 테스트에 문제가 생겼습니다.
 ```java
 SecurityContextHolder.getContext().setAuthentication(authentication);
 
-        chain.doFilter(request, response);
+chain.doFilter(request, response);
 ``` 
