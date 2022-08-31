@@ -15,6 +15,7 @@
 
 
 # ERD
+<img width="794" alt="image" src="https://user-images.githubusercontent.com/79268661/187623884-0fda1815-cca8-442b-b47a-5fe1de9ce26e.png">
 
 # Server Architecture
 
