@@ -17,7 +17,8 @@
 <img width="794" alt="image" src="https://user-images.githubusercontent.com/79268661/187623884-0fda1815-cca8-442b-b47a-5fe1de9ce26e.png">
 
 # Server Architecture
-![image](https://user-images.githubusercontent.com/79268661/187624820-4ba4b138-00d7-444f-88f9-43315aeedb89.png)
+![image](https://user-images.githubusercontent.com/79268661/187625787-3a95ee0d-9797-40ec-bca6-40a472c80097.png)
+
 
 # Member
 
