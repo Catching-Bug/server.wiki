@@ -13,13 +13,11 @@
 |[✅ 위치 조회 API 대용량 처리 방안](https://github.com/Catching-Bug/server/wiki/Employ-%EC%97%94%ED%8B%B0%ED%8B%B0-%EC%A0%81%EC%9A%A9-%EA%B3%A0%EC%B0%B0)|
 |[✅ Entity Delete가 되지않은 문제](https://github.com/Catching-Bug/server/wiki/Entity-Delete%EA%B0%80-%EB%90%98%EC%A7%80-%EC%95%8A%EC%9D%80-%EB%AC%B8%EC%A0%9C)|
 
-
 # ERD
 <img width="794" alt="image" src="https://user-images.githubusercontent.com/79268661/187623884-0fda1815-cca8-442b-b47a-5fe1de9ce26e.png">
 
 # Server Architecture
-
-# Domain
+![image](https://user-images.githubusercontent.com/79268661/187624820-4ba4b138-00d7-444f-88f9-43315aeedb89.png)
 
 # Member
 
